@@ -7,6 +7,7 @@
 * Options to record BSL before and after meals
 * Adjustable time scale for the graph
 * Questionnaire scoring and result
+* Scroll panes
 
 ## Other ideas
 * Plotting amount of carbs against BSL
