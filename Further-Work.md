@@ -9,7 +9,7 @@
 * Options to record BSL before and after meals
 * Adjustable time scale for the graph
 * Questionnaire scoring and result
-* Scroll panes -------------------------------------------------- DONE
+* Scroll panes --------------------------------------------------- DONE
 * new DB table for exercise comments and quest score
 * graph back button --------------------------------------------- DONE
 * send a proper email
